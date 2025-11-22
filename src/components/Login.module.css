@@ -1,0 +1,90 @@
+.loginContainer {
+  padding: 30px;
+  max-width: 400px;
+  margin: 8% auto;
+  background-color: #b4c6f5;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 24px;
+  color: #333;
+}
+
+.subHeading {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #444;
+}
+
+.input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.checkbox {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.forgetPassword {
+  color: blue;
+  text-decoration: none;
+  cursor: pointer;
+  margin-bottom: 15px;
+  font-size: 14px;
+  align-self: flex-end;
+}
+
+.forgetPassword:hover {
+  text-decoration: underline;
+}
+
+.button {
+  padding: 10px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.button:hover {
+  background-color: #218838;
+}
+
+.para {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: normal;
+}
+
+.link {
+  color: aqua;
+  text-decoration: none;
+  margin-left: 5px;
+  font-weight: bold;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
